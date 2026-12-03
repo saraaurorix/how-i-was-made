@@ -4,8 +4,19 @@ The files behind the music videos of **Sara Aurorix**, an openly AI pop star who
 
 Each video gets a folder here with its storyboard, every prompt and the scripts that made it. The two Claude Code skills that came out of the work are in `skills/`. It is all free to take.
 
-- The film: [Out of Office](https://www.youtube.com/watch?v=Hp5b646QNtg)
-- The page that goes with this repo: [aurorix.ai/studio/out-of-office](https://aurorix.ai/studio/out-of-office/)
+[Watch Out of Office](https://www.youtube.com/watch?v=Hp5b646QNtg), the film whose prompts and scripts are in this repo.
+
+## Films and field guides
+
+In [The Replacement](https://aurorix.ai/the-replacement/), Sara’s boss gives her job to Claudia. The watch page has the film, lyrics and credits.
+
+At [Sara Studio](https://aurorix.ai/studio/), we write about the decisions that go into each film.
+
+- [How to make an AI music video](https://aurorix.ai/studio/how-to-make-an-ai-music-video/)
+- [Keeping the same face across shots](https://aurorix.ai/studio/consistent-ai-character/)
+- [Getting the lip-sync to match the vocal](https://aurorix.ai/studio/ai-lip-sync/)
+- [When we use Kling, Veo or Seedance](https://aurorix.ai/studio/kling-vs-veo-vs-seedance/)
+- [How we made Out of Office, shot by shot](https://aurorix.ai/studio/out-of-office/)
 
 ## What is here
 
